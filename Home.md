@@ -10,7 +10,8 @@ This wiki serves as a central hub for all documentation and tips related to the 
 
 |Name| Version | Link | 
 |----------|----------|---|
-|DSPElib|  0.20.036  | [git.pg.edu.pl/dspe/DSPElib/](https://git.pg.edu.pl/dspe/DSPElib/)|
+|DSPElib|  0.20.036  | [github.com/marblok/DSPElib](https://github.com/marblok/DSPElib)|
+| |    | [git.pg.edu.pl/dspe/DSPElib/](https://git.pg.edu.pl/dspe/DSPElib/)|
 | wxWidgets| 3.2.2 | [wxwidgets.org](https://www.wxwidgets.org)|
 
 
